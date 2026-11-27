@@ -29,7 +29,7 @@ mestre(asuma, shikamaru).
 mestre(asuma, ino).
 mestre(asuma, choji).
 mestre(naruto, konohamaru).
-% Exercicio 1 (item 1): Boruto foi treinado por Sasuke e por Naruto
+%Sabendo que Boruto foi treinado por Sasuke e por Naruto
 mestre(sasuke, boruto).
 mestre(naruto, boruto).
 % Fatos: Natureza do chakra (ninja, elemento)
@@ -122,5 +122,5 @@ aprendiz_de_elite(Ninja) :-
 
 %Query: quem são os aprendizes de elite?
 % aprendiz_de_elite(X).
-% Resultado ao rodar X = sasuke ; X = sasuke ; X = boruto
+% X = sasuke ; X = sasuke ; X = boruto
 % (sasuke aparece duas vezes pois tem duas naturezas fogo e raio)
